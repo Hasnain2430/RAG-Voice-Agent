@@ -1,0 +1,38 @@
+# API (new frontend)
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+
+# Streamlit (legacy)
+streamlit>=1.45.0
+streamlit-webrtc>=0.47.0
+audio-recorder-streamlit>=0.0.8
+
+# LLM APIs
+google-generativeai>=0.4.0
+openai>=1.12.0  # For DeepSeek and Kimi (OpenAI-compatible API)
+
+# Vector Database
+pinecone>=3.0.0
+
+# Embeddings
+sentence-transformers>=2.5.0
+
+# Speech Processing
+openai-whisper>=20231117
+edge-tts>=6.1.10
+
+# Web Scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.3
+lxml>=5.1.0
+cloudscraper>=1.2.71
+
+# Utilities
+python-dotenv>=1.0.1
+asyncio>=3.4.3
+aiohttp>=3.9.3
+pydub>=0.25.1
+
+# Audio processing
+soundfile>=0.12.1
+numpy>=1.26.4
